@@ -1,0 +1,16 @@
+=== Spesifikasi Sistem ===
+--- CPU ---
+Architecture:                            x86_64
+CPU(s):                                  8
+On-line CPU(s) list:                     0-7
+Model name:                              6th Gen Intel(R) Core(TM) i3-6100U
+Thread(s) per core:                      2
+NUMA node0 CPU(s):                       0-7
+--- Jumlah Thread (nproc) ---
+8
+--- RAM ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       702Mi       2.8Gi        50Mi       349Mi       3.0Gi
+Swap:          1.0Gi       152Ki       1.0Gi
+--- Versi Docker ---
+Docker version 29.10.2, build 57d3ebd
